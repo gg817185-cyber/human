@@ -1,0 +1,16 @@
+Сравнение master и demo:
+Отличие только в файле README.
+В master после слияния веток hat, boots и buttons в README содержится фраза:
+"with nice buttons on his jacket (buttons branch)"
+В demo эта фраза отсутствует, так как ветка buttons в demo не была слита.
+То есть demo = master + hat + boots, а наш master = master + hat + boots + buttons.
+
+Количество коммитов в удалённом репозитории: 7
+Комментарии коммитов:
+init
+boots
+README added
+dots
+fix readme
+Merge remote-tracking branch 'origin/boots' into boots_buttons
+Merge remote-tracking branch 'origin/buttons' into boots_buttons
